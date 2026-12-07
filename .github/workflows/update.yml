@@ -1,7 +1,8 @@
 # Every Monday at 06:00 UTC (and by hand: Actions → Update the lists → Run workflow), fetch this week's lists from
 # firstmonday.ai and commit them, one commit for every country. The endpoint is public and needs no secret: it
-# answers only what this repo shows. If it fails, or answers anything but this week's files, every one of them and
-# none empty, the run fails and changes nothing.
+# answers only what this repo shows. If it fails, or answers anything but this week's files (every country the repo
+# already holds, none empty, and nothing but a README per country), the run fails and changes nothing. A country the
+# site lists and the repo doesn't hold yet gets its folder in the same commit.
 name: Update the lists
 
 on:
@@ -22,14 +23,16 @@ jobs:
     timeout-minutes: 10
     env:
       ENDPOINT: https://firstmonday.ai/api/github-lists
-      # the files the repo holds: the root README and one per country, by the site's country slugs
+      # the files the repo must always get: the root README and one per country, by the site's country slugs.
+      # An answer without one of them fails the run; a country that isn't here yet is accepted (see "Check them").
       FILES: >-
         README.md
         united-states/README.md canada/README.md united-kingdom/README.md ireland/README.md germany/README.md
         netherlands/README.md belgium/README.md france/README.md austria/README.md switzerland/README.md
-        sweden/README.md denmark/README.md norway/README.md finland/README.md poland/README.md spain/README.md
-        italy/README.md portugal/README.md australia/README.md new-zealand/README.md mexico/README.md
-        brazil/README.md india/README.md
+        sweden/README.md denmark/README.md norway/README.md finland/README.md poland/README.md hungary/README.md
+        czechia/README.md slovenia/README.md romania/README.md spain/README.md italy/README.md portugal/README.md
+        australia/README.md new-zealand/README.md mexico/README.md brazil/README.md argentina/README.md
+        india/README.md
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -47,11 +50,14 @@ jobs:
         run: |
           set -euo pipefail
           expected="$(printf '%s\n' $FILES | jq -R . | jq -s 'sort')"
+          # every file the repo must get is there; any other is one README in a folder named like a country slug
           jq -e --arg week "$WEEK" --argjson expected "$expected" '
             .week == $week
             and (.generatedAt | type == "string")
             and (.files | type == "object")
-            and ((.files | keys) == $expected)
+            and (($expected - (.files | keys)) == [])
+            and ((.files | length) <= 80)
+            and ([.files | keys[] | test("^(?:[a-z]+(?:-[a-z]+)*/)?README\\.md$")] | all)
             and ([.files[] | type == "string" and length > 100 and length < 1000000] | all)
           ' "$RUNNER_TEMP/lists.json" > /dev/null || {
             echo "::error::The lists for $WEEK aren't what this repo expects: nothing was changed."
@@ -62,17 +68,18 @@ jobs:
       - name: Write them
         run: |
           set -euo pipefail
-          for path in $FILES; do
+          jq -r '.files | keys[]' "$RUNNER_TEMP/lists.json" > "$RUNNER_TEMP/paths.txt"
+          while IFS= read -r path; do
             mkdir -p "$(dirname "$path")"
             jq -j --arg path "$path" '.files[$path]' "$RUNNER_TEMP/lists.json" > "$path"
-          done
+          done < "$RUNNER_TEMP/paths.txt"
 
       - name: Commit
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- $FILES
+          git add --pathspec-from-file="$RUNNER_TEMP/paths.txt"
           if git diff --cached --quiet; then
             echo "No change for $WEEK."
             exit 0
