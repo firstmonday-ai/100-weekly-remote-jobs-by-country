@@ -1,8 +1,8 @@
 # 100 best new remote jobs this week, by country
 
-Every Monday, the 100 best new remote jobs open to people in each of 23 countries: English-language jobs that say, in the post's own words, that they hire where you live. Picked by [First Monday](https://firstmonday.ai/?utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w48), which reads remote job posts for who they can actually hire.
+Every Monday, the 100 best new remote jobs open to people in each of 28 countries: English-language jobs that say, in the post's own words, that they hire where you live. Picked by [First Monday](https://firstmonday.ai/?utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w50), which reads remote job posts for who they can actually hire.
 
-Week of Mon 23 Nov 2026 · 2,205 jobs · from employers' own job boards
+Week of Mon 7 Dec 2026 · 2,753 jobs · from employers' own job boards
 
 | Country | Jobs this week | List |
 | --- | ---: | --- |
@@ -18,21 +18,26 @@ Week of Mon 23 Nov 2026 · 2,205 jobs · from employers' own job boards
 | Switzerland | 100 | [switzerland/](switzerland/README.md) |
 | Sweden | 100 | [sweden/](sweden/README.md) |
 | Denmark | 100 | [denmark/](denmark/README.md) |
-| Norway | 86 | [norway/](norway/README.md) |
+| Norway | 100 | [norway/](norway/README.md) |
 | Finland | 100 | [finland/](finland/README.md) |
 | Poland | 100 | [poland/](poland/README.md) |
+| Hungary | 100 | [hungary/](hungary/README.md) |
+| Czechia | 100 | [czechia/](czechia/README.md) |
+| Slovenia | 100 | [slovenia/](slovenia/README.md) |
+| Romania | 100 | [romania/](romania/README.md) |
 | Spain | 100 | [spain/](spain/README.md) |
 | Italy | 100 | [italy/](italy/README.md) |
 | Portugal | 100 | [portugal/](portugal/README.md) |
-| Australia | 77 | [australia/](australia/README.md) |
-| New Zealand | 42 | [new-zealand/](new-zealand/README.md) |
+| Australia | 90 | [australia/](australia/README.md) |
+| New Zealand | 63 | [new-zealand/](new-zealand/README.md) |
 | Mexico | 100 | [mexico/](mexico/README.md) |
 | Brazil | 100 | [brazil/](brazil/README.md) |
+| Argentina | 100 | [argentina/](argentina/README.md) |
 | India | 100 | [india/](india/README.md) |
 
 ## Get it by email
 
-**[Get the new remote jobs open to you by email every Monday](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w48)**, for your country and your kind of work. Free.
+**[Get the new remote jobs open to you by email every Monday](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w50)**, for your country and your kind of work. Free.
 
 ## How we pick
 

@@ -1,107 +1,138 @@
-# 42 best new remote jobs open to people in New Zealand
+# 63 best new remote jobs open to people in New Zealand
 
-Week of Mon 23 Nov 2026 · 42 of 48 open · from employers' own job boards
+Week of Mon 7 Dec 2026 · 63 of 135 open · from employers' own job boards
 
 Every job below says, in its own words, that it hires in New Zealand, or anywhere: those come last in each section. We first saw them in the 7 days before Monday, and they were still open when this list was made. The company decides in the end, so read its post before you apply.
 
-[Engineering](#engineering) 12 · [Sales](#sales) 5 · [Customer success](#customer-success) 3 · [Data and AI](#data-and-ai) 2 · [Operations](#operations) 4 · [Finance](#finance) 1 · [People and HR](#people-and-hr) 1 · [Marketing](#marketing) 7 · [Education](#education) 3 · [Other](#other) 4
+[Engineering](#engineering) 13 · [Sales](#sales) 8 · [Customer success](#customer-success) 3 · [Data and AI](#data-and-ai) 2 · [Operations](#operations) 8 · [Finance](#finance) 2 · [People and HR](#people-and-hr) 2 · [Marketing](#marketing) 10 · [Product and design](#product-and-design) 3 · [Healthcare](#healthcare) 2 · [Education](#education) 2 · [Other](#other) 8
 
 ## Engineering
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Staff Engineer On Prem | Buildkite | – | Nov 20 | “ANZ Region” | [Details](https://firstmonday.ai/jobs/staff-engineer-on-prem-buildkite-8ef1e159?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Senior Engineer Platform/On Prem | Buildkite | – | Nov 20 | “ANZ Region” | [Details](https://firstmonday.ai/jobs/senior-engineer-platform-on-prem-buildkite-dd043242?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Workday HCM Consultant | Collaborative | – | Nov 20 | “AUS - Melbourne - Remote · AUS - Australia - Sydney · AUS…” | [Details](https://firstmonday.ai/jobs/workday-hcm-consultant-collaborative-f9d24986?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Workday Payroll, Absence, Time Tracking Senior Principal Consultant | Collaborative | – | Nov 20 | “AUS - Melbourne - Remote · NZL - New Zealand - Remote” | [Details](https://firstmonday.ai/jobs/workday-payroll-absence-time-tracking-senior-principal-consultant-collaborative-d26ac811?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Senior Infrastructure Security Engineer(DevSecOps) | Binance | – | Nov 19 | “Australia · Hong Kong · Malaysia · New Zealand · Singapore · Taiwan” | [Details](https://firstmonday.ai/jobs/senior-infrastructure-security-engineer-devsecops-apac-remote-binance-651f3fb3?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| EverWell – Senior Software Engineer | EverCommerce | – | Nov 17 | “This role is full time, permanent and can be based anywhere in New…” · Remote or hybrid, by choice (Auckland, Wellington, Dunedin) | [Details](https://firstmonday.ai/jobs/everwell-senior-software-engineer-remote-nz-evercommerce-1e9d0cb1?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Senior Drupal Developer | GDIT | $106,250 - $143,750/yr · currency not stated | Nov 22 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/senior-drupal-developer-gdit-eb6ef0a6?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Senior Security and Automation Engineer | Modern IT | $6,000–7,500/mo | Nov 19 | “We welcome applicants globally whose local hours support this…” | [Details](https://firstmonday.ai/jobs/senior-security-and-automation-engineer-modern-it-c8a7fe87?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Software Engineer – Postgres Tooling | Supabase | – | Nov 19 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/software-engineer-postgres-tooling-supabase-b10e15e8?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| IT Systems Engineer | CapsLock | – | – | “Remote - Global, Central & Eastern Europe” | [Details](https://firstmonday.ai/jobs/it-systems-engineer-capslock-899f9604?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Forward Deployed Engineer | Camunda | – | Nov 17 | “Fully remote and global” | [Details](https://firstmonday.ai/jobs/forward-deployed-engineer-camunda-5e8e3c4b?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | Canonical | – | Nov 16 | “Home based - Worldwide” | [Details](https://firstmonday.ai/jobs/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-2c64c6ec?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Project Engineer, Civil – PIPELINE | LeoLabs | Up to A$189k/yr | Nov 30 | “Remote, Asia Pacific Region” | [Details](https://firstmonday.ai/jobs/project-engineer-civil-pipeline-leolabs-62c85d9a?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Platform Engineer (CI/CD & Developer Productivity) | Binance | – | Dec 1 | “Australia · Hong Kong · Malaysia · New Zealand · Singapore · Taiwan” | [Details](https://firstmonday.ai/jobs/platform-engineer-ci-cd-developer-productivity-binance-7692c8b3?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Geospatial Web Developer | TNC | $80k–128k/yr · US | Dec 3 | “This position may be based in any country where TNC has an…” | [Details](https://firstmonday.ai/jobs/geospatial-web-developer-tnc-4b3a6cd0?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Senior / Staff Software Engineer, Low Latency | Clear Street | $200,000 - $350,000/yr · currency not stated | Dec 1 | “Anywhere” | [Details](https://firstmonday.ai/jobs/senior-staff-software-engineer-low-latency-clear-street-80b4dbb2?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Staff AI Product Engineer | Distru | $200k–300k/yr | Nov 9 | “Remote, Worldwide” | [Details](https://firstmonday.ai/jobs/staff-ai-product-engineer-distru-28d1433a?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| AI Loop Engineer | SearchApi | – | Dec 5 | “Remote - Lithuania · Remote - North Macedonia · Remote - Canada ·…” | [Details](https://firstmonday.ai/jobs/ai-loop-engineer-searchapi-5196c54a?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| AI Search Engineer | SearchApi | – | Dec 5 | “Remote - Lithuania · Remote - North Macedonia · Remote - Canada ·…” | [Details](https://firstmonday.ai/jobs/ai-search-engineer-searchapi-cdb31768?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Software Engineer, Observability – Logging | Supabase | – | Dec 4 | “We hire globally.” | [Details](https://firstmonday.ai/jobs/software-engineer-observability-logging-japan-singapore-supabase-fabf6aeb?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Senior Software Engineer, Backend | DHIS2 | – | Dec 2 | “You can work remotely from any country in the world or from our…” · Remote or hybrid, by choice | [Details](https://firstmonday.ai/jobs/senior-software-engineer-backend-dhis2-a4435769?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| SWE/AI Engineer/FDE Contractor | Autostep | – | Dec 2 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/swe-ai-engineer-fde-contractor-autostep-aa4cb313?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Senior SecOps Engineer | Lido | – | Dec 1 | “Worldwide” | [Details](https://firstmonday.ai/jobs/senior-secops-engineer-lido-3d55262d?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Volunteer Application Technical Support (Microsoft Power Automate) | African Institute for Artificial Intelligence | – | Nov 30 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/volunteer-application-technical-support-microsoft-power-automate-african-institute-for-artificial-intelligence-cc5fcad2?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Growth Engineer | beehiiv | – | Nov 10 | “Growth Engineer (Global)” | [Details](https://firstmonday.ai/jobs/growth-engineer-beehiiv-74ac2043?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Sales
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Sponsorship Sales Manager (Davos 2027) – Elvoro Ltd | Elvoro | – | Nov 20 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/sponsorship-sales-manager-davos-2027-elvoro-ltd-elvoro-fba05289?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Independent Sales Representative – Elvoro Ltd | Elvoro | – | Nov 20 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/independent-sales-representative-elvoro-ltd-elvoro-f52e3ad1?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| SEA P2P Business Development Specialist | Bybit | – | Nov 20 | “APAC - Remote” | [Details](https://firstmonday.ai/jobs/sea-p2p-business-development-specialist-bybit-61312c7e?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Head of Strategic Pursuits | ElevenLabs | – | Nov 17 | “This is a remote global role within the Revenue organization.” | [Details](https://firstmonday.ai/jobs/head-of-strategic-pursuits-elevenlabs-f5de7d0a?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Business Development Lead (Trading) | Optimum | – | Nov 17 | “Work from wherever you do your best thinking.” | [Details](https://firstmonday.ai/jobs/business-development-lead-trading-optimum-blockchain-networking-a5bb63e2?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Customer Growth | Cloudbeds | – | Dec 2 | “Australia · New Zealand” | [Details](https://firstmonday.ai/jobs/customer-growth-cloudbeds-5c3a1c40?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Key Account Manager | P1 Security | – | Dec 2 | “Location: Asia Pacific (full remote position with travel required)” | [Details](https://firstmonday.ai/jobs/key-account-manager-p1-security-0f3b7f0f?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Sales Officer – Prayagraj | Kenvue | – | Dec 2 | “Asia Pacific, India, Haryana, Gurgaon” | [Details](https://firstmonday.ai/jobs/sales-officer-prayagraj-kenvue-bfc3c64e?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Field Application Scientist, FAS – NGS | Twist Bioscience | – | Dec 1 | “APAC - Remote” | [Details](https://firstmonday.ai/jobs/field-application-scientist-fas-ngs-twist-bioscience-2214c594?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Global Customer Manager | Kimball Solutions | $110000 - $160000/yr · currency not stated | Dec 4 | “Kimball Electronics Corporate Headquarters · Remote - Anywhere” | [Details](https://firstmonday.ai/jobs/global-customer-manager-kimball-solutions-d33a9f4c?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Cruise & Resort Booking Specialist | Never Ending Travels | – | – | “This is a 100% remote opportunity that allows you to work from…” | [Details](https://firstmonday.ai/jobs/cruise-resort-booking-specialist-work-from-home-never-ending-travels-2e358453?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Account Executive, SEO & GEO | Interdependence | – | Dec 4 | “100% Remote, Forever - Work from anywhere in the world” | [Details](https://firstmonday.ai/jobs/account-executive-seo-geo-interdependence-4799d12f?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Enterprise Account Executive III – NA | Camunda | – | Dec 4 | “Fully remote and global” | [Details](https://firstmonday.ai/jobs/enterprise-account-executive-iii-na-camunda-f970d90d?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Customer success
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Trader Support Specialist | Tradeify | – | Nov 17 | “Remote – APAC” | [Details](https://firstmonday.ai/jobs/trader-support-specialist-tradeify-7b958015?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Technical Support Engineer | Laravel | – | Nov 17 | “Technical Support Engineer (APAC)” | [Details](https://firstmonday.ai/jobs/technical-support-engineer-laravel-b9d24578?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Customer Success Director (Part-time, Remote) | Moontech | – | Nov 16 | “Location: Remote (global)” | [Details](https://firstmonday.ai/jobs/customer-success-director-part-time-remote-moontech-13332eb4?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Technical Support Engineer | Akuity | – | Dec 1 | “Remote - APAC / Oceania” | [Details](https://firstmonday.ai/jobs/technical-support-engineer-apac-oceania-akuity-f5869fc8?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Customer Success Manager (Influencer Marketing) | ambi. | €30k–35k/yr | Dec 3 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/customer-success-manager-influencer-marketing-ambi-fec32069?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Customer Support Specialist | beehiiv | – | Nov 9 | “Customer Support Specialist (global)” | [Details](https://firstmonday.ai/jobs/customer-support-specialist-beehiiv-826ad6a4?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Data and AI
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Machine Learning Engineer | Numrah | – | – | “Worldwide” | [Details](https://firstmonday.ai/jobs/machine-learning-engineer-numrah-e80ab97a?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Sustainability Science Fellow | Nature Conservancy | – | Nov 17 | “This position may be based in any country where TNC has an…” | [Details](https://firstmonday.ai/jobs/sustainability-science-fellow-nature-conservancy-6bd5fd77?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Intermediate AI Engineer | Optimal Workshop | – | Dec 3 | “this role can be based anywhere in New Zealand or Australia” | [Details](https://firstmonday.ai/jobs/intermediate-ai-engineer-remote-anz-optimal-workshop-764108ad?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Redteam Attack Researcher | FAR.AI | $40–60/hr · contract | Dec 2 | “Location: Remote globally” | [Details](https://firstmonday.ai/jobs/redteam-attack-researcher-far-ai-9e75ed72?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Operations
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| SAP Data & Analytics Delivery Manager | DyFlex Solutions | – | – | “the ability to work from anywhere in Australia or New Zealand” | [Details](https://firstmonday.ai/jobs/sap-data-analytics-delivery-manager-dyflex-solutions-18d02ad1?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Partner Liaison | GDIT | $64,230 - $74,750/yr · currency not stated | Nov 20 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/partner-liaison-gdit-16444a4e?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| AI Operations Monitor – Digital Operations & Incident Response | Lightly AG | $20–30/hr | Nov 18 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/ai-operations-monitor-digital-operations-incident-response-lightly-c677d0b8?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Administrative Assistant | AnswerThis | – | Nov 18 | “Remote (Worldwide)” | [Details](https://firstmonday.ai/jobs/administrative-assistant-answerthis-ac32fa30?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Site Selection Lead – PIPELINE | LeoLabs | Up to A$175k/yr | Nov 30 | “Remote, Asia Pacific Region” | [Details](https://firstmonday.ai/jobs/project-manager-site-acquisition-pipeline-leolabs-44227dcf?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| HR Technology Practice – Operations Manager | Rolling Arrays | – | Dec 1 | “Remote, with accountability — we work across APAC.” | [Details](https://firstmonday.ai/jobs/hr-technology-practice-operations-manager-rolling-arrays-bfcd2249?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Global Medical Records & Billing Specialist | Crisp Recruit | $2,000–2,500/mo | Dec 2 | “This is a full-time, fully remote position open to candidates…” | [Details](https://firstmonday.ai/jobs/global-medical-records-billing-specialist-crisp-recruit-d5041aba?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Manager, Account Operations Specialists | Adaptive Biotechnologies | $101,600 - $152,400/yr · currency not stated | Dec 1 | “Remote (WFH)” | [Details](https://firstmonday.ai/jobs/manager-account-operations-specialists-adaptive-biotechnologies-6dd71ce9?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Manager Global Service Delivery | C.H. Robinson | $77k–173k/yr · currency not stated | Dec 1 | “This position may be based in any of our RMS locations globally.” | [Details](https://firstmonday.ai/jobs/manager-global-service-delivery-c-h-robinson-1dda12e7?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| IT Operations & Data Privacy Administrator | Avia Oversight | – | Dec 4 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/it-operations-data-privacy-administrator-avia-oversight-28df8fb6?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Legal Operations Specialist | Supabase | – | Dec 3 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/legal-operations-specialist-supabase-44619d1b?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Freelancer Project Manager / Business Analyst | Vexcash | – | Dec 3 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/freelancer-project-manager-business-analyst-vexcash-40768cc3?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Finance
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Financial Crime Lead | Centrapay | – | Nov 17 | “New Zealand” | [Details](https://firstmonday.ai/jobs/financial-crime-analyst-centrapay-9115dd78?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| TradFi Solutions Expert | Bybit | – | Dec 1 | “APAC - Remote” | [Details](https://firstmonday.ai/jobs/tradfi-solution-expert-bybit-cd39346b?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Senior Financial Analyst | GDIT | $73,965 - $95,450/yr · currency not stated | Dec 4 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/senior-financial-analyst-gdit-a8aba8ba?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## People and HR
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| People & Culture (HR) Business Partner | World Vision | – | Nov 20 | “This is a remote/homeworking opportunity open to candidates…” | [Details](https://firstmonday.ai/jobs/people-culture-hr-business-partner-world-vision-4a54b277?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Remote Sourcing Coordinator | Intelligent Technical Solutions | From $4.08/hr · currency not stated | Dec 3 | “International” | [Details](https://firstmonday.ai/jobs/remote-sourcing-coordinator-intelligent-technical-solutions-e4baacca?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Recruiter (Outbound) | Mint Source | – | Dec 2 | “Fully remote work, wherever you are based.” | [Details](https://firstmonday.ai/jobs/recruiter-outbound-mint-source-fc4e713b?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Marketing
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Video Content Editor | The Flex | – | Nov 21 | “London · Czech Republic · Italy · Belfast · Liechtenstein · Oran ·…” | [Details](https://firstmonday.ai/jobs/video-content-editor-the-flex-fe40ea28?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| EverWell – ANZ Regional Marketing Specialist | EverCommerce | – | Nov 17 | “This role is full time, permanent and can be based anywhere in New…” · Remote or hybrid, by choice (Auckland, Wellington, Dunedin) | [Details](https://firstmonday.ai/jobs/everwell-anz-regional-marketing-specialist-remote-nz-evercommerce-3cd089dd?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Retention & CLV Operator | Glow25 | – | Nov 20 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/retention-clv-operator-glow25-by-primal-state-performance-c6bc8362?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Growth Acquisition Operator | Glow25 | – | Nov 20 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/growth-acquisition-operator-glow25-by-primal-state-performance-d94d4895?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Performance Creative Designer | Flipper | – | Nov 19 | “Global Remote” · Remote or hybrid, by choice | [Details](https://firstmonday.ai/jobs/performance-creative-designer-flipper-eb4bd732?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Senior Performance Strategist | Superside | – | Nov 16 | “Global” | [Details](https://firstmonday.ai/jobs/senior-performance-strategist-superside-10fe9774?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Content Manager | SKELAR | – | Nov 16 | “Global, Remote” | [Details](https://firstmonday.ai/jobs/content-manager-skelar-9f09a62a?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| News Editor | POLITICO | – | Dec 3 | “The position is full-time and fully remote, based in Australia or…” | [Details](https://firstmonday.ai/jobs/news-editor-politico-6c05d55c?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| EverWell – Marketing Automation Specialist | EverCommerce | – | Dec 3 | “This role is full time, permanent and can be based anywhere in New…” | [Details](https://firstmonday.ai/jobs/everwell-marketing-automation-specialist-remote-new-zealand-or-australia-evercommerce-3c67b5ef?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Manager, Stewardship and Donor Experiences | TFA | $55k–86k/yr · US | Dec 2 | “LOCATION: Flexible” | [Details](https://firstmonday.ai/jobs/manager-stewardship-and-donor-experiences-tfa-cc5510d7?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Director, International Marketing | TKO | $125k–140k/yr | Dec 2 | “This position can be based anywhere, with a preference for…” | [Details](https://firstmonday.ai/jobs/director-international-marketing-tko-1a39f0fc?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Director, International Marketing | WWE | $125k–140k/yr | Dec 2 | “This position can be based anywhere, with a preference for…” | [Details](https://firstmonday.ai/jobs/director-international-marketing-wwecorp-10a8355c?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Working Student, Content | Weflow | – | Dec 4 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/working-student-content-weflow-5672e322?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Events & Field Marketing Lead (Influencer Marketing) | ambi. | – | Dec 3 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/events-field-marketing-lead-influencer-marketing-ambi-7960b0d4?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Product Marketing Manager – MongoDB | Percona | – | Dec 3 | “Worldwide” | [Details](https://firstmonday.ai/jobs/product-marketing-manager-mongodb-percona-bcc06a13?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Video Editor | RZ HR Studio | – | Dec 2 | “Fully remote opportunity, open to candidates worldwide.” | [Details](https://firstmonday.ai/jobs/video-editor-rz-hr-studio-b3588dfb?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| PR Account Executive, Health | Interdependence | – | Dec 1 | “Work from anywhere in the world while you enjoy the flexibility of…” | [Details](https://firstmonday.ai/jobs/pr-account-executive-health-interdependence-124f31d7?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+
+## Product and design
+
+| Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
+| --- | --- | --- | --- | --- | --- |
+| Product Manager, Global Learning & Knowledge Platforms | Teach For All | – | Nov 13 | “Remote locations: Australia, Bangladesh, Belgium, Canada, Chile…” | [Details](https://firstmonday.ai/jobs/product-manager-global-learning-knowledge-platforms-teach-for-all-95fd243f?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Product Manager | EULER | – | Dec 3 | “Worldwide” | [Details](https://firstmonday.ai/jobs/product-manager-euler-c3673a42?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Product Manager (Volunteer) | Vexnovate Ventures | – | Dec 2 | “Location: Fully remote, worldwide” | [Details](https://firstmonday.ai/jobs/product-manager-volunteer-vexnovate-ventures-6f63ab61?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+
+## Healthcare
+
+| Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
+| --- | --- | --- | --- | --- | --- |
+| Senior Clinical Research Associate | Psi Cro | – | Nov 29 | “The position is fully remote within New Zealand.” | [Details](https://firstmonday.ai/jobs/senior-clinical-research-associate-psi-cro-0c26c9ef?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Nurse Medical Reviewer | GDIT | $83,927 - $113,549/yr · currency not stated | Dec 3 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/nurse-medical-reviewer-gdit-4c8084a1?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Education
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Group Leader | Volaris Group | – | Nov 17 | “Remote Australia · Remote, New Zealand” | [Details](https://firstmonday.ai/jobs/group-leader-volarisgroup-861a92f5?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Russian Pedagogy Expert (Pedagogy) | Duolingo | – | Nov 18 | “Worldwide” | [Details](https://firstmonday.ai/jobs/russian-pedagogy-expert-pedagogy-duolingo-e2655e83?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Volunteer Science Teacher Job Description | Dastras Foundation | – | Nov 17 | “Remote (International)” · Remote or office, by choice | [Details](https://firstmonday.ai/jobs/volunteer-science-teacher-job-description-dastras-foundation-128fb524?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| DeFi Analyst and Educator | Decentralized Masters | $40k–108k/yr | Dec 3 | “You have the ability to work from anywhere in the world!” | [Details](https://firstmonday.ai/jobs/defi-analyst-and-educator-decentralized-masters-d2a8504d?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Senior Instructor, Safety and Quality Systems | Avia Oversight | – | Dec 4 | “Remote (International)” · Remote or office, by choice | [Details](https://firstmonday.ai/jobs/senior-instructor-safety-and-quality-systems-avia-oversight-1255992c?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ## Other
 
 | Job | Company | Pay | Posted | Why it's open to New Zealand | Details |
 | --- | --- | --- | --- | --- | --- |
-| Junior Editorial Writer (FTC – PTC) – Weekend Focused | GAMURS Group | – | Nov 20 | “Worldwide” | [Details](https://firstmonday.ai/jobs/junior-editorial-writer-ftc-ptc-weekend-focused-gamurs-5202a97f?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Red Team Lead | Supabase | – | Nov 20 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/red-team-lead-supabase-dc7106ab?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| Timber Think Tank Participant Application | Timber Platforms | – | Nov 19 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/timber-think-tank-participant-application-timber-platforms-980bc339?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
-| DRR and Emergency Advisor | OlamAid | – | Nov 13 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/drr-and-emergency-advisor-olamaid-376d64ab?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48) |
+| Workday HCM Principal Consultant | Collaborative | – | Dec 2 | “AUS - Melbourne - Remote · AUS - Australia - Sydney · AUS - Western…” | [Details](https://firstmonday.ai/jobs/workday-hcm-principal-consultant-collaborative-ce3acba1?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Workday Recruiting & HCM Senior Principal Consultant | Collaborative | – | Dec 2 | “AUS - Melbourne - Remote · AUS - Australia - Perth · AUS - South…” | [Details](https://firstmonday.ai/jobs/workday-recruiting-hcm-senior-principal-consultant-collaborative-b278dbde?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Technical Writer (NZ applicants only) | Portainer.io | – | Dec 1 | “New Zealand” | [Details](https://firstmonday.ai/jobs/technical-writer-nz-based-role-portainer-io-90236e5f?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Planned Giving Manager | GiveDirectly | £66k/yr | Dec 4 | “Global” | [Details](https://firstmonday.ai/jobs/planned-giving-manager-givedirectly-b0ea0cdd?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Remote Vacation Booker- Part Time | Never Ending Travels | – | – | “while enjoying the freedom to work from anywhere” | [Details](https://firstmonday.ai/jobs/remote-vacation-booker-part-time-never-ending-travels-c8aa49c5?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Books Content Writer | ScreenRant | – | – | “As a worldwide leader, ScreenRant operates at a rapid pace” | [Details](https://firstmonday.ai/jobs/books-content-writer-screenrant-2dfe637c?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Join IHRB’s Board of Trustees | Institute for Human Rights & Business | – | Dec 4 | “You can apply from anywhere in the world.” | [Details](https://firstmonday.ai/jobs/join-ihrb-s-board-of-trustees-institute-for-human-rights-business-27a5e219?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
+| Freelance Translator | Progyny Global | – | Dec 2 | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/freelance-translator-progyny-global-9f23f145?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50) |
 
 ---
 
-**Get the new remote jobs open to you in New Zealand by email every Monday:** [sign up for the weekly list](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48).
+**Get the new remote jobs open to you in New Zealand by email every Monday:** [sign up for the weekly list](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50).
 
-Every remote job open to people in New Zealand, not only this week's: [firstmonday.ai](https://firstmonday.ai/jobs/new-zealand?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w48). [All 23 countries](../README.md) · [How we pick](../README.md#how-we-pick)
+Every remote job open to people in New Zealand, not only this week's: [firstmonday.ai](https://firstmonday.ai/jobs/new-zealand?utm_source=github&utm_medium=repo&utm_campaign=nzl&utm_content=2026-w50). [All 28 countries](../README.md) · [How we pick](../README.md#how-we-pick)
 
 © First Monday. All rights reserved: you may link to this list and quote it with attribution (see [LICENSE](../LICENSE)).
