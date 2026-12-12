@@ -1,8 +1,8 @@
 # 100 best new remote jobs this week, by country
 
-Every Monday, the 100 best new remote jobs open to people in each of 28 countries: English-language jobs that say, in the post's own words, that they hire where you live. Picked by [First Monday](https://firstmonday.ai/?utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w50), which reads remote job posts for who they can actually hire.
+Every Monday, the 100 best new remote jobs open to people in each of 29 countries: English-language jobs that say, in the post's own words, that they hire where you live. Picked by [First Monday](https://firstmonday.ai/?utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w50), which reads remote job posts for who they can actually hire.
 
-Week of Mon 7 Dec 2026 · 2,753 jobs · from employers' own job boards
+Week of Mon 7 Dec 2026 · 2,833 jobs · from employers' own job boards
 
 | Country | Jobs this week | List |
 | --- | ---: | --- |
@@ -28,8 +28,9 @@ Week of Mon 7 Dec 2026 · 2,753 jobs · from employers' own job boards
 | Spain | 100 | [spain/](spain/README.md) |
 | Italy | 100 | [italy/](italy/README.md) |
 | Portugal | 100 | [portugal/](portugal/README.md) |
-| Australia | 90 | [australia/](australia/README.md) |
-| New Zealand | 63 | [new-zealand/](new-zealand/README.md) |
+| Greece | 100 | [greece/](greece/README.md) |
+| Australia | 79 | [australia/](australia/README.md) |
+| New Zealand | 54 | [new-zealand/](new-zealand/README.md) |
 | Mexico | 100 | [mexico/](mexico/README.md) |
 | Brazil | 100 | [brazil/](brazil/README.md) |
 | Argentina | 100 | [argentina/](argentina/README.md) |

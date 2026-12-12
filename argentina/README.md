@@ -1,32 +1,35 @@
 # 100 best new remote jobs open to people in Argentina
 
-Week of Mon 7 Dec 2026 · 100 of 238 open · from employers' own job boards
+Week of Mon 7 Dec 2026 · 100 of 229 open · from employers' own job boards
 
 Every job below says, in its own words, that it hires in Argentina, or anywhere: those come last in each section. We first saw them in the 7 days before Monday, and they were still open when this list was made. The company decides in the end, so read its post before you apply.
 
-[Engineering](#engineering) 17 · [Sales](#sales) 14 · [Customer success](#customer-success) 11 · [Data and AI](#data-and-ai) 7 · [Operations](#operations) 16 · [Finance](#finance) 3 · [People and HR](#people-and-hr) 6 · [Marketing](#marketing) 15 · [Product and design](#product-and-design) 2 · [Healthcare](#healthcare) 3 · [Education](#education) 1 · [Other](#other) 5
+[Engineering](#engineering) 20 · [Sales](#sales) 12 · [Customer success](#customer-success) 12 · [Data and AI](#data-and-ai) 5 · [Operations](#operations) 16 · [Finance](#finance) 2 · [People and HR](#people-and-hr) 6 · [Marketing](#marketing) 13 · [Product and design](#product-and-design) 5 · [Healthcare](#healthcare) 3 · [Other](#other) 6
 
 ## Engineering
 
 | Job | Company | Pay | Posted | Why it's open to Argentina | Details |
 | --- | --- | --- | --- | --- | --- |
 | LATAM – Jr Solutions Developer (Argentina Listed for Platform Purposes) | Ruvixx | $600/mo · contract | Dec 3 | “Location: Remote (LATAM), with daily overlap with the team's working…” | [Details](https://firstmonday.ai/jobs/latam-jr-solutions-developer-argentina-listed-for-platform-purposes-ruvixx-258528ba?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| 1214 – AWS Java Developer | GoFasti | $2,300–2,800/mo · contract | Dec 3 | “We need an English-proficient AWS Java Developer, based in Latin…” | [Details](https://firstmonday.ai/jobs/1214-aws-java-developer-gofasti-24369039?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| 1214 – AWS Systems Administrator | GoFasti | $2,300–2,800/mo · contract | Dec 3 | “We need an English-proficient AWS Systems Administrator, based in…” | [Details](https://firstmonday.ai/jobs/1214-aws-java-developer-gofasti-24369039?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior Software Engineer | Doximity | $165k–227k/yr | Dec 2 | “This role is remote in the United States, Canada, or some countries…” | [Details](https://firstmonday.ai/jobs/senior-software-engineer-doximity-8cbda4b3?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | CAD Programmer / Technical Drafter (Stone & Countertops) | Outsourcing Advantage | $7 - $9/hr · currency not stated | Dec 1 | “Philippines · Dominican Republic · Costa Rica · Argentina · Mexico ·…” | [Details](https://firstmonday.ai/jobs/cad-programmer-technical-drafter-stone-countertops-outsourcing-advantage-cd1bdc6c?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Software Engineer – DevOps – Bitnomial | Payward | $96k–192k/yr | Nov 10 | “United States · Brazil · United Arab Emirates · Ireland · Peru ·…” | [Details](https://firstmonday.ai/jobs/software-engineer-devops-bitnomial-payward-143a2233?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Solution Architect | Coderio | – | Dec 4 | “Argentina · Uruguay · Colombia · Brasil · Chile · Peru · Ecuador” | [Details](https://firstmonday.ai/jobs/solution-architect-coderio-45bff395?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Empirical – Lead AI Engineer | Empirical | – | Dec 4 | “Location: Latin America (Remote)” | [Details](https://firstmonday.ai/jobs/empirical-lead-ai-engineer-empirical-00d7a288?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Senior Edge Security Engineer | Coderio | – | Dec 4 | “Ciudad Autónoma de Buenos Aires · Montevideo · Argentina · Córdoba” | [Details](https://firstmonday.ai/jobs/senior-edge-security-engineer-coderio-a1fa8894?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Solutions Analyst – Clinical Trials Payments Integration | Bertoni Solutions | – | Dec 3 | “Remote, Remote, Argentina” | [Details](https://firstmonday.ai/jobs/solutions-analyst-clinical-trials-payments-integration-100-remote-argentina-bertoni-solutions-d5ef78a0?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Informatica IDMC Technical Lead | NTT DATA, Europe & LATAM, Branch in USA | – | Dec 2 | “Location: 100% remote, seeking candidates located in LATAM.” | [Details](https://firstmonday.ai/jobs/informatica-idmc-technical-lead-ntt-data-europe-latam-branch-in-usa-2b28ba37?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| QA Automation Engineer | Bridgenext | – | Dec 2 | “Workplace: Remote – Argentina, supporting US-based client” | [Details](https://firstmonday.ai/jobs/qa-automation-engineer-bridgenext-73f0fd9e?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior Full Stack Engineer (Ruby on Rails) | OurAssistants | – | Dec 2 | “Must be currently residing in the Latin America” | [Details](https://firstmonday.ai/jobs/senior-full-stack-engineer-ruby-on-rails-ourassistants-19b44e01?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Full Stack Engineer (Ruby on Rails) | OurAssistants | – | Dec 2 | “Must be currently residing in the Latin America” | [Details](https://firstmonday.ai/jobs/full-stack-engineer-ruby-on-rails-ourassistants-3d332cd1?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior F5 Consultant – XC | C-Serv | – | Dec 2 | “You must be based in, and remain based in, Argentina for the…” | [Details](https://firstmonday.ai/jobs/senior-f5-consultant-xc-c-serv-e67530e1?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Onboarding Engineer | EULER | – | Nov 30 | “Worldwide” | [Details](https://firstmonday.ai/jobs/onboarding-engineer-euler-3afe57a9?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Senior FullStack / Platform Engineer | LatamCent | – | Nov 30 | “Hiring Region: Latin America.” | [Details](https://firstmonday.ai/jobs/senior-fullstack-platform-engineer-latamcent-bd63a855?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Software Operations Engineer | CCBill | – | Nov 25 | “Location: South America” | [Details](https://firstmonday.ai/jobs/software-operations-engineer-ccbill-7d5ffb1f?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Intermediate Azure Software Developer | Quest | – | Nov 24 | “AMER-CA-SK-Remote” | [Details](https://firstmonday.ai/jobs/intermediate-azure-software-developer-quest-4b5e7770?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| AI Software Engineer – Audit | Quest | – | Nov 20 | “AMER-CA-QC-Remote” | [Details](https://firstmonday.ai/jobs/ai-software-engineer-audit-quest-76651c6c?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Developer Relations Engineer | Atum | – | Nov 19 | “Remote - U.S. · Remote - Brazil · Remote - Argentina · Remote…” | [Details](https://firstmonday.ai/jobs/developer-relations-engineer-atum-software-9eca610f?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Geospatial Web Developer | TNC | $80k–128k/yr · US | Dec 3 | “This position may be based in any country where TNC has an…” | [Details](https://firstmonday.ai/jobs/geospatial-web-developer-tnc-4b3a6cd0?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Senior / Staff Software Engineer, Low Latency | Clear Street | $200,000 - $350,000/yr · currency not stated | Dec 1 | “Anywhere” | [Details](https://firstmonday.ai/jobs/senior-staff-software-engineer-low-latency-clear-street-80b4dbb2?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Staff AI Product Engineer | Distru | $200k–300k/yr | Nov 9 | “Remote, Worldwide” | [Details](https://firstmonday.ai/jobs/staff-ai-product-engineer-distru-28d1433a?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Sales
 
@@ -34,15 +37,13 @@ Every job below says, in its own words, that it hires in Argentina, or anywhere:
 | --- | --- | --- | --- | --- | --- |
 | Inside Sale Representative (SMB) | Documo | Up to $70k/yr | Dec 4 | “As a fully distributed company, we are open to hiring anywhere” | [Details](https://firstmonday.ai/jobs/inside-sale-representative-smb-documo-f8a214cf?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Sales Development Representative | Documo | Up to $65k/yr | Dec 4 | “As a fully distributed company, we are open to hiring anywhere” | [Details](https://firstmonday.ai/jobs/sales-development-representative-documo-8e9cbf71?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Sr. Solutions Engineer, ITSM | Atlassian | $168k–219k/yr · US | Dec 4 | “Sr. Solutions Engineer, ITSM - LATAM” · Remote or hybrid, by choice | [Details](https://firstmonday.ai/jobs/sr-solutions-engineer-itsm-atlassian-e94d1c9a?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Head of Global Solutions Engineering – Service Collection | Atlassian | $206k–324k/yr | Nov 30 | “San Francisco - United States - San Francisco, California 94104…” | [Details](https://firstmonday.ai/jobs/head-of-global-solutions-engineering-service-collection-atlassian-1415ad04?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | BDR, Minut Living | Minut | – | Dec 3 | “Location: Remote, Latin America, working US Eastern or Central…” | [Details](https://firstmonday.ai/jobs/bdr-minut-living-minut-c8cf0a56?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Solution Engineer | Snowflake | – | Dec 2 | “Location: Must be located in Argentina.” | [Details](https://firstmonday.ai/jobs/solution-engineer-snowflake-84f73bc6?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Sr. Sales and Customer Experience Manager | Arival Bank | – | Dec 2 | “Singapore · Argentina · Philippines · Hong Kong” | [Details](https://firstmonday.ai/jobs/sr-sales-and-customer-experience-manager-arival-bank-799c9fa8?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Country Manager (Poker) | WPT Global | – | Dec 2 | “🏡 Fully Remote Role: Work from anywhere in LATAM.” | [Details](https://firstmonday.ai/jobs/country-manager-poker-wpt-global-382eefd8?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Fleet Key Account Manager | Talixo | – | Dec 2 | “Fleet Key Account Manager within LATAM region” | [Details](https://firstmonday.ai/jobs/fleet-key-account-manager-remote-brazil-talixo-1b138411?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Sales Manager | Geeks on Site | – | Nov 30 | “we welcome applications from qualified candidates across Latin…” | [Details](https://firstmonday.ai/jobs/sales-manager-geeks-on-site-62f723e1?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Sales Development Representative Semi Senior – Mixilo | Muttdata | – | Nov 26 | “Argentina” | [Details](https://firstmonday.ai/jobs/sales-development-representative-semi-senior-mixilo-muttdata-abc52e83?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Product Sales Development Representative | Muttdata | – | Nov 26 | “Argentina” | [Details](https://firstmonday.ai/jobs/sales-development-representative-semi-senior-mixilo-muttdata-abc52e83?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Sales & Account Manager Latin America | SCOUTASTIC | – | Nov 12 | “You are based in Latin America, ideally in Argentina, Brazil or Mexico” | [Details](https://firstmonday.ai/jobs/sales-account-manager-latin-america-scoutastic-f6c072db?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Sales & Account Manager Latin America | SCOUTASTIC | – | Nov 12 | “You are based in Latin America, ideally in Argentina, Brazil or Mexico” | [Details](https://firstmonday.ai/jobs/sales-account-manager-latin-america-justaddai-14ead6be?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Global Customer Manager | Kimball Solutions | $110000 - $160000/yr · currency not stated | Dec 4 | “Kimball Electronics Corporate Headquarters · Remote - Anywhere” | [Details](https://firstmonday.ai/jobs/global-customer-manager-kimball-solutions-d33a9f4c?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
@@ -62,18 +63,17 @@ Every job below says, in its own words, that it hires in Argentina, or anywhere:
 | Customer Success Manager- Apps | Kayzen | – | Nov 30 | “Remote LATAM” | [Details](https://firstmonday.ai/jobs/customer-success-manager-apps-kayzen-53ed1419?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | B2B Customer Onboarding & Success Specialist | CookUnity | – | Nov 30 | “Latam (Remote)” | [Details](https://firstmonday.ai/jobs/b2b-customer-onboarding-success-specialist-cookunity-dacd2028?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Customer Success Specialist | SafePaas | – | Nov 16 | “Argentina” | [Details](https://firstmonday.ai/jobs/customer-success-specialist-safepaas-7a55d989?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Customer Success Manager (Influencer Marketing) | ambi. | €30k–35k/yr | Dec 3 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/customer-success-manager-influencer-marketing-ambi-fec32069?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Data and AI
 
 | Job | Company | Pay | Posted | Why it's open to Argentina | Details |
 | --- | --- | --- | --- | --- | --- |
-| Senior Data & Integration Engineer | LatamCent | $6,500/mo | Nov 30 | “Location: 100% remote, LATAM, working within 2 hours of US Eastern…” | [Details](https://firstmonday.ai/jobs/senior-data-integration-engineer-latamcent-fb819250?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | AI Engineer /LLMOps | Vantora | – | Dec 4 | “Location: Remote from LATAM” | [Details](https://firstmonday.ai/jobs/ai-engineer-llmops-remote-latam-vantora-55ca6aab?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Machine Learning Engineer (NLP) | Factored | – | Dec 4 | “Latin America” | [Details](https://firstmonday.ai/jobs/machine-learning-engineer-nlp-factored-62dadf27?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | AI Enablement Manager – Product & Workflow Automation | Rehire | – | Dec 1 | “Argentina” | [Details](https://firstmonday.ai/jobs/ai-enablement-manager-product-workflow-automation-rehire-7ec6a5ad?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior MLOps Engineer | Proofpoint | – | Dec 1 | “Argentina - Remote” | [Details](https://firstmonday.ai/jobs/senior-mlops-engineer-proofpoint-923ca350?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Automation Engineer, Data | Adoreal | – | Nov 30 | “candidates should be living and working in LATAM.” | [Details](https://firstmonday.ai/jobs/automation-engineer-data-adoreal-111d6e1b?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | RevOps Data Infrastructure Engineer | AltiSales | – | Nov 12 | “Based in Latin America, with good overlap with US business hours.” | [Details](https://firstmonday.ai/jobs/revops-data-infrastructure-engineer-latam-remote-altisales-a0499da2?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Redteam Attack Researcher | FAR.AI | $40–60/hr · contract | Dec 2 | “Location: Remote globally” | [Details](https://firstmonday.ai/jobs/redteam-attack-researcher-far-ai-9e75ed72?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Operations
 
@@ -86,15 +86,15 @@ Every job below says, in its own words, that it hires in Argentina, or anywhere:
 | Amazon Inventory & Logistics Specialist | Blankspace-Ph | – | Dec 3 | “Remote (Philippines) · Remote (Venezuela) · Remote (Chile) · Remote…” | [Details](https://firstmonday.ai/jobs/amazon-inventory-logistics-specialist-blankspace-ph-1682b6b1?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Project Delivery Executive | Chemin | – | Dec 3 | “Based in Latin America and comfortable working independently in a…” | [Details](https://firstmonday.ai/jobs/project-delivery-executive-chemin-253e8168?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Enterprise Systems Administrator | DoiT | – | Dec 2 | “This role is based remotely as a full-time employee in LATAM.” | [Details](https://firstmonday.ai/jobs/senior-enterprise-systems-administrator-doit-f8defbef?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Director of Global Project Management and Regional Lead (Latin America) | Ora | – | Dec 1 | “Remote-LATAM” | [Details](https://firstmonday.ai/jobs/director-of-global-project-management-and-regional-lead-latin-america-ora-7423a97b?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior System Administrator | Acronis | – | Dec 1 | “Mexico - Remote · Colombia - Remote · Brazil - Remote · Argentina…” | [Details](https://firstmonday.ai/jobs/senior-system-administrator-acronis-850a39f2?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Systems Support Specialist | Placemakr | – | Nov 30 | “Remote - Argentina” | [Details](https://firstmonday.ai/jobs/systems-support-specialist-placemakr-12fd8a46?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Contract Administrator | Puzzle Consulting Services | – | Nov 30 | “Location: Latin America” | [Details](https://firstmonday.ai/jobs/contract-administrator-puzzle-consulting-services-558b5d16?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Amazon Operations Manager | Adaptive Teams | – | Nov 30 | “Location: LatAm - Fully Remote” | [Details](https://firstmonday.ai/jobs/amazon-operations-manager-fully-remote-adaptive-teams-b10f2970?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Temporary – B2B Transaction Review Specialist | CookUnity | – | Nov 30 | “Latam (Remote)” | [Details](https://firstmonday.ai/jobs/temporary-b2b-transaction-review-specialist-cookunity-d86547f0?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Legal Secretary – Part-Time | Nir Yu | – | Nov 24 | “Remote contractor role based in Latin America” | [Details](https://firstmonday.ai/jobs/legal-secretary-part-time-nir-yu-3a32aae4?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Delivery Manager | VEXXHOST | – | Nov 19 | “We welcome applications from candidates worldwide.” | [Details](https://firstmonday.ai/jobs/delivery-manager-vexxhost-b293d291?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | RevOps & Systems Specialist | AltiSales | – | Nov 12 | “Based in Latin America, with good overlap with US business hours.” | [Details](https://firstmonday.ai/jobs/revops-systems-specialist-latam-remote-altisales-682154ca?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Global Medical Records & Billing Specialist | Crisp Recruit | $2,000–2,500/mo | Dec 2 | “This is a full-time, fully remote position open to candidates…” | [Details](https://firstmonday.ai/jobs/global-medical-records-billing-specialist-crisp-recruit-d5041aba?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Manager, Account Operations Specialists | Adaptive Biotechnologies | $101,600 - $152,400/yr · currency not stated | Dec 1 | “Remote (WFH)” | [Details](https://firstmonday.ai/jobs/manager-account-operations-specialists-adaptive-biotechnologies-6dd71ce9?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Finance
 
@@ -102,7 +102,6 @@ Every job below says, in its own words, that it hires in Argentina, or anywhere:
 | --- | --- | --- | --- | --- | --- |
 | Jr Accountant LATAM | Alphalion | $1,400–1,750/mo · currency not stated | Dec 1 | “This is a remote-first position open to candidates based in Latin…” | [Details](https://firstmonday.ai/jobs/jr-accountant-latam-alphalion-7a12d512?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Payroll Specialist | eJam | $42k–54k/yr · contract · currency not stated | Dec 1 | “Location: Remote - LATAM” | [Details](https://firstmonday.ai/jobs/payroll-specialist-ejam-36a18cc9?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Senior Financial Analyst | GDIT | $73,965 - $95,450/yr · currency not stated | Dec 4 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/senior-financial-analyst-gdit-a8aba8ba?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## People and HR
 
@@ -110,8 +109,8 @@ Every job below says, in its own words, that it hires in Argentina, or anywhere:
 | --- | --- | --- | --- | --- | --- |
 | Contract Senior Recruiter – CRA | worldwide | $69k–138k/yr · US | Dec 4 | “This is a remote role open to candidates based in United States or…” | [Details](https://firstmonday.ai/jobs/contract-senior-recruiter-cra-us-or-argentina-worldwide-10b008dd?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | HR Coordinator | WorkBetterNow | $1,200–1,600/mo | Nov 17 | “Remote - LATAM & Caribbean” | [Details](https://firstmonday.ai/jobs/hr-coordinator-workbetternow-e35d7917?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| FSP Sourcer (6-Month Fixed-Term Contract) | Thermo Fisher Scientific | – | Dec 6 | “Remote, Brazil · Santiago de Chile, Chile · Remote, Colombia ·…” | [Details](https://firstmonday.ai/jobs/fsp-sourcer-6-month-fixed-term-contract-thermo-fisher-scientific-c38c626e?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Recruiter – (6-Month Fixed-Term Contract) | Thermo Fisher Scientific | – | Dec 6 | “Remote, Brazil · Santiago de Chile, Chile · Remote, Colombia ·…” | [Details](https://firstmonday.ai/jobs/recruiter-6-month-fixed-term-contract-thermo-fisher-scientific-617b0ea0?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| FSP Sourcer (Fully Remote mode) and (6-Month Fixed-Term Contract) | Thermo Fisher Scientific | – | Dec 6 | “Remote, Brazil · Santiago de Chile, Chile · Remote, Colombia ·…” | [Details](https://firstmonday.ai/jobs/fsp-sourcer-6-month-fixed-term-contract-thermo-fisher-scientific-c38c626e?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Recruiter – (Fully Remote Model) and (6-Month Fixed-Term Contract) | Thermo Fisher Scientific | – | Dec 6 | “Remote, Brazil · Santiago de Chile, Chile · Remote, Colombia ·…” | [Details](https://firstmonday.ai/jobs/recruiter-6-month-fixed-term-contract-thermo-fisher-scientific-617b0ea0?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Head of Talent | Constructor | – | Dec 5 | “Remote · Remote - Florida, US · Remote - AMER · Remote - Texas, US” | [Details](https://firstmonday.ai/jobs/head-of-talent-constructor-3fe429cc?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | People Operations Lead | Law Offices of Sabrina Li | – | Dec 4 | “Argentina · Colombia” | [Details](https://firstmonday.ai/jobs/people-operations-lead-law-offices-of-sabrina-li-2a0ea2cc?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
@@ -119,57 +118,53 @@ Every job below says, in its own words, that it hires in Argentina, or anywhere:
 
 | Job | Company | Pay | Posted | Why it's open to Argentina | Details |
 | --- | --- | --- | --- | --- | --- |
-| 1211 – Social Media Content & Community Manager | GoFasti | $1,600–2,600/mo · contract | Dec 1 | “We need an English-fluent Social Media Content & Community Manager…” | [Details](https://firstmonday.ai/jobs/1211-social-media-content-community-manager-gofasti-f2ca3a53?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Email Retention Analyst | Shameless Foods | $1,500–2,000/mo · contract | Dec 1 | “Location: Remote – LATAM” | [Details](https://firstmonday.ai/jobs/email-retention-analyst-shameless-foods-9fd5c4ed?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Email Retention Designer | Shameless Foods | $2,800–3,200/mo · contract · currency not stated | Dec 1 | “Location: Remote – LATAM” | [Details](https://firstmonday.ai/jobs/email-retention-designer-shameless-foods-822e8db2?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Email Retention Analyst | Shameless Foods | $1,500–2,000/mo · contract | Dec 1 | “100% remote: work from anywhere within LATAM, with daily overlap…” | [Details](https://firstmonday.ai/jobs/email-retention-analyst-shameless-foods-9fd5c4ed?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Growth Lead D2C – Acquisition & Lifecycle | Airtm | – | Dec 4 | “Remote – LATAM \| Individual Contributor (no direct reports)” | [Details](https://firstmonday.ai/jobs/growth-lead-d2c-acquisition-lifecycle-airtm-b9de47d3?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Argentina Email Marketing Manager | CrucialPoint | – | – | “Argentina Email Marketing Manager” | [Details](https://firstmonday.ai/jobs/argentina-email-marketing-manager-crucialpoint-e94bc8db?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Social Media Content Producer (1-Year Fixed-Term) | HCWH/Practice Greenhealth | – | Dec 3 | “Open worldwide, with a strong preference for candidates based in…” | [Details](https://firstmonday.ai/jobs/social-media-content-producer-1-year-fixed-term-hcwh-practice-greenhealth-3f6ea51f?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior Product Marketing Manager – Storage Security | Opswat | – | Dec 3 | “AMER - Remote” | [Details](https://firstmonday.ai/jobs/senior-product-marketing-manager-storage-security-opswat-39479778?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Director of Marketing – Storage Security | Opswat | – | Dec 3 | “AMER - Remote” | [Details](https://firstmonday.ai/jobs/director-of-marketing-storage-security-opswat-ffd6f669?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Senior Creative Strategist, CPG | Power Digital | – | Dec 3 | “Remote - Argentina” | [Details](https://firstmonday.ai/jobs/senior-creative-strategist-cpg-power-digital-3c8d7d5c?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Part-Time Community Manager (Weekends) | Power Digital | – | Dec 3 | “Remote - Argentina” | [Details](https://firstmonday.ai/jobs/part-time-community-manager-weekends-power-digital-2674d2a3?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Advertising Marketing Designer | Winona | – | Dec 2 | “Mexico (Remote) · Philippines (Remote) · Argentina (Remote) · Brazil…” | [Details](https://firstmonday.ai/jobs/advertising-marketing-designer-winona-9c2fb73a?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Semi Senior Outbound Marketing Specialist | Azumo | – | Dec 2 | “The role is fully remote across Latin America, aligned to your…” | [Details](https://firstmonday.ai/jobs/outbound-marketing-specialist-azumo-f0d8889e?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Junior Outbound Marketing Specialist | Azumo | – | Dec 2 | “The role is fully remote across Latin America, aligned to your…” | [Details](https://firstmonday.ai/jobs/outbound-marketing-specialist-azumo-f0d8889e?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Campaign Manager | Binance | – | Dec 1 | “Argentina · Colombia · Mexico · Peru” | [Details](https://firstmonday.ai/jobs/campaign-manager-latam-binance-42a34a87?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Founding Product Marketing Manager | EULER | – | Nov 25 | “Worldwide” | [Details](https://firstmonday.ai/jobs/founding-product-marketing-manager-euler-1d707be2?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Paid Media Specialist / Trafficker | Contáctica | – | Nov 17 | “Argentina” | [Details](https://firstmonday.ai/jobs/paid-media-specialist-trafficker-contactica-0660374a?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Director, International Marketing | TKO | $125k–140k/yr | Dec 2 | “This position can be based anywhere, with a preference for…” | [Details](https://firstmonday.ai/jobs/director-international-marketing-tko-1a39f0fc?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Director, International Marketing | WWE | $125k–140k/yr | Dec 2 | “This position can be based anywhere, with a preference for…” | [Details](https://firstmonday.ai/jobs/director-international-marketing-wwecorp-10a8355c?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Product and design
 
 | Job | Company | Pay | Posted | Why it's open to Argentina | Details |
 | --- | --- | --- | --- | --- | --- |
 | Product Manager, Margin & Risk (Prime) | Alpaca | – | Dec 1 | “Remote - Americas” | [Details](https://firstmonday.ai/jobs/product-manager-margin-risk-prime-alpaca-d902f7bc?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Business Analyst | Bridgenext | – | Dec 1 | “This is a remote role open to candidates in LATAM” | [Details](https://firstmonday.ai/jobs/business-analyst-bridgenext-c7829ee7?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Product designer | Pasito | – | Nov 30 | “Argentina · Brazil · Colombia · Peru · Chile” | [Details](https://firstmonday.ai/jobs/product-designer-pasito-04b304dd?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Product Designer, Money | MetaMask | $125k–195k/yr · US | Nov 30 | “UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote” | [Details](https://firstmonday.ai/jobs/product-designer-money-metamask-2a47171b?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| AI Product Manager | Sur | $6,000–8,000/mo | Nov 30 | “This position is open to candidates worldwide, meaning you can apply…” | [Details](https://firstmonday.ai/jobs/ai-product-manager-sur-d3179cd6?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Healthcare
 
 | Job | Company | Pay | Posted | Why it's open to Argentina | Details |
 | --- | --- | --- | --- | --- | --- |
 | Director- US Reimbursement | CSL | – | Dec 4 | “Americas, US, Remote, CSL Behring” | [Details](https://firstmonday.ai/jobs/director-us-reimbursement-csl-853a4dc6?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Senior Med Spa Front Desk / Patient Coordinator | Vertu Agent | – | Dec 2 | “Colombia · Argentina · Mexico · Philippines · Costa Rica · Nicaragua” | [Details](https://firstmonday.ai/jobs/senior-med-spa-front-desk-patient-coordinator-vertu-agent-f981869d?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Study Start Up Associate I | ICON | – | Dec 2 | “Home based in Argentina.” | [Details](https://firstmonday.ai/jobs/study-start-up-associate-i-icon-d24b13bd?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-
-## Education
-
-| Job | Company | Pay | Posted | Why it's open to Argentina | Details |
-| --- | --- | --- | --- | --- | --- |
-| DeFi Analyst and Educator | Decentralized Masters | $40k–108k/yr | Dec 3 | “You have the ability to work from anywhere in the world!” | [Details](https://firstmonday.ai/jobs/defi-analyst-and-educator-decentralized-masters-d2a8504d?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Director of Clinical Project Management and Regional Lead (Latin America) | Ora | – | Dec 1 | “Remote-LATAM” | [Details](https://firstmonday.ai/jobs/director-of-global-project-management-and-regional-lead-latin-america-ora-7423a97b?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ## Other
 
 | Job | Company | Pay | Posted | Why it's open to Argentina | Details |
 | --- | --- | --- | --- | --- | --- |
+| Security GRC Analyst, Mergers & Acquisitions | Payward | $83k–166k/yr | Dec 2 | “United Kingdom · Brazil · Ireland · Peru · Sweden · Colombia ·…” | [Details](https://firstmonday.ai/jobs/security-grc-analyst-mergers-acquisitions-payward-a6a03ae9?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Lead, Competitive Intelligence Specialist | Fivetran | $218k–303k/yr | Dec 1 | “Remote, California, United States, AMER” | [Details](https://firstmonday.ai/jobs/competitive-intelligence-specialist-fivetran-7383ebec?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Senior Research Manager, Emergency Cash | GiveDirectly | £77k/yr | Nov 30 | “Global” | [Details](https://firstmonday.ai/jobs/senior-research-manager-emergency-cash-givedirectly-0330bdf0?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
-| Security GRC Analyst, Mergers & Acquisitions | Payward | $83k–166k/yr | Nov 12 | “United Kingdom · Brazil · Ireland · Peru · Sweden · Colombia ·…” | [Details](https://firstmonday.ai/jobs/security-grc-analyst-mergers-acquisitions-payward-a6a03ae9?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Product Counsel, Tokenization & Digital Assets | Alpaca | – | Dec 4 | “Remote - Americas” | [Details](https://firstmonday.ai/jobs/product-counsel-tokenization-digital-assets-alpaca-78b90040?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
+| Senior Legal Assistant / Paralegal | Vertu Agent | – | Dec 2 | “Colombia · Argentina · Mexico · Philippines · Costa Rica · Nicaragua” | [Details](https://firstmonday.ai/jobs/senior-legal-assistant-paralegal-vertu-agent-c5ced633?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 | Planned Giving Manager | GiveDirectly | £66k/yr | Dec 4 | “Global” | [Details](https://firstmonday.ai/jobs/planned-giving-manager-givedirectly-b0ea0cdd?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50) |
 
 ---
 
 **Get the new remote jobs open to you in Argentina by email every Monday:** [sign up for the weekly list](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50).
 
-Every remote job open to people in Argentina, not only this week's: [firstmonday.ai](https://firstmonday.ai/jobs/argentina?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50). [All 28 countries](../README.md) · [How we pick](../README.md#how-we-pick)
+Every remote job open to people in Argentina, not only this week's: [firstmonday.ai](https://firstmonday.ai/jobs/argentina?utm_source=github&utm_medium=repo&utm_campaign=arg&utm_content=2026-w50). [All 29 countries](../README.md) · [How we pick](../README.md#how-we-pick)
 
 © First Monday. All rights reserved: you may link to this list and quote it with attribution (see [LICENSE](../LICENSE)).
