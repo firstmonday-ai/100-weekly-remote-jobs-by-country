@@ -1,8 +1,8 @@
 # 100 best new remote jobs this week, by country
 
-Every Monday, the 100 best new remote jobs open to people in each of 29 countries: English-language jobs that say, in the post's own words, that they hire where you live. Picked by [First Monday](https://firstmonday.ai/?utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w50), which reads remote job posts for who they can actually hire.
+Every Monday, the 100 best new remote jobs open to people in each of 29 countries: English-language jobs that say, in the post's own words, that they hire where you live. Picked by [First Monday](https://firstmonday.ai/?utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w51), which reads remote job posts for who they can actually hire.
 
-Week of Mon 7 Dec 2026 · 2,833 jobs · from employers' own job boards
+Week of Mon 14 Dec 2026 · 2,846 jobs · from employers' own job boards
 
 | Country | Jobs this week | List |
 | --- | ---: | --- |
@@ -29,7 +29,7 @@ Week of Mon 7 Dec 2026 · 2,833 jobs · from employers' own job boards
 | Italy | 100 | [italy/](italy/README.md) |
 | Portugal | 100 | [portugal/](portugal/README.md) |
 | Greece | 100 | [greece/](greece/README.md) |
-| Australia | 79 | [australia/](australia/README.md) |
+| Australia | 92 | [australia/](australia/README.md) |
 | New Zealand | 54 | [new-zealand/](new-zealand/README.md) |
 | Mexico | 100 | [mexico/](mexico/README.md) |
 | Brazil | 100 | [brazil/](brazil/README.md) |
@@ -38,7 +38,7 @@ Week of Mon 7 Dec 2026 · 2,833 jobs · from employers' own job boards
 
 ## Get it by email
 
-**[Get the new remote jobs open to you by email every Monday](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w50)**, for your country and your kind of work. Free.
+**[Get the new remote jobs open to you by email every Monday](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=readme&utm_content=2026-w51)**, for your country and your kind of work. Free.
 
 ## How we pick
 
