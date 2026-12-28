@@ -1,164 +1,128 @@
-# 89 best new remote jobs open to people in Australia
+# 53 best new remote jobs open to people in Australia
 
-Week of Mon 21 Dec 2026 · 89 of 106 open · from employers' own job boards
+Week of Mon 28 Dec 2026 · 53 of 55 open · from employers' own job boards
 
 Every job below says, in its own words, that it hires in Australia, or anywhere: those come last in each section. We first saw them in the 7 days before Monday, and they were still open when this list was made. The company decides in the end, so read its post before you apply.
 
-[Engineering](#engineering) 14 · [Sales](#sales) 12 · [Customer success](#customer-success) 7 · [Data and AI](#data-and-ai) 8 · [Operations](#operations) 13 · [Finance](#finance) 1 · [People and HR](#people-and-hr) 2 · [Marketing](#marketing) 14 · [Product and design](#product-and-design) 6 · [Healthcare](#healthcare) 2 · [Education](#education) 1 · [Other](#other) 9
+[Engineering](#engineering) 4 · [Sales](#sales) 12 · [Customer success](#customer-success) 5 · [Data and AI](#data-and-ai) 1 · [Operations](#operations) 5 · [Finance](#finance) 1 · [People and HR](#people-and-hr) 5 · [Marketing](#marketing) 5 · [Product and design](#product-and-design) 4 · [Healthcare](#healthcare) 3 · [Education](#education) 3 · [Other](#other) 5
 
 ## Engineering
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Senior Software Engineer, Control Plane | LanceDB | $180k–250k/yr | Dec 18 | “US, Canada or APAC” | [Details](https://firstmonday.ai/jobs/senior-software-engineer-control-plane-lancedb-189fab04?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Staff Solutions Architect | Temporal Technologies | A$193k–253k/yr | Dec 14 | “Reside in Australia and are eligible to work without sponsorship.” | [Details](https://firstmonday.ai/jobs/staff-solutions-architect-australia-temporal-technologies-e7e7be6f?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Platform Engineer | ShiftCare | – | Dec 17 | “Australia” | [Details](https://firstmonday.ai/jobs/senior-platform-engineer-shiftcare-84340ac6?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Junior DevOps Engineer | Forwood Safety | – | Dec 17 | “We're looking for a Junior DevOps Engineer based in Australia” | [Details](https://firstmonday.ai/jobs/junior-devops-engineer-forwood-safety-83ec2293?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Product Engineer | Sensiba | – | Dec 15 | “Australia” | [Details](https://firstmonday.ai/jobs/product-engineer-sensiba-2a87763d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Site Reliability Engineer | 51f67855 3ba7 445a 99bb 97e9f5093e4b | – | Dec 15 | “Americas · APAC” | [Details](https://firstmonday.ai/jobs/site-reliability-engineer-51f67855-3ba7-445a-99bb-97e9f5093e4b-01bc0b7b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| SecOps Engineer | Supabase | – | Dec 14 | “Remote, APAC” | [Details](https://firstmonday.ai/jobs/secops-engineer-new-zealand-australia-japan-supabase-60711206?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Platform Architect — SIEM, Observability & Security Operations | CrowdStrike | – | Dec 14 | “Australia - Remote, NW · Australia - Remote, SA · Australia…” | [Details](https://firstmonday.ai/jobs/platform-architect-siem-observability-security-operations-crowdstrike-aaf6744d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Integration Developer – Sr | GDIT | $115,591 - $156,389/yr · currency not stated | Dec 19 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/integration-developer-sr-gdit-0f34d369?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Technical Program Manager, Emergency Cash \[Limited-term Maternity Cover\] | GiveDirectly | £83k/yr | Dec 14 | “Global” | [Details](https://firstmonday.ai/jobs/senior-technical-program-manager-emergency-cash-limited-term-maternity-cover-givedirectly-bed0db34?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Frontend Engineer (Angular, TypeScript) | Pippin Title | – | Dec 18 | “Anywhere in the world” | [Details](https://firstmonday.ai/jobs/senior-frontend-engineer-angular-typescript-pippin-title-e4a08764?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Backend / Integrations Engineer | Pippin Title | – | Dec 18 | “Anywhere in the world” | [Details](https://firstmonday.ai/jobs/senior-backend-integrations-engineer-pippin-title-31bc81b1?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| AI Internal Tools Engineer | beehiiv | – | Dec 16 | “AI Internal Tools Engineer (Global)” | [Details](https://firstmonday.ai/jobs/ai-internal-tools-engineer-beehiiv-fd8fa5a5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| #6 Data Developer Semi Senior (IoT & Control Systems) | Muttdata | – | Dec 14 | “Remote-first culture – work from anywhere!” | [Details](https://firstmonday.ai/jobs/6-data-developer-ssr-iot-embedded-systems-muttdata-a693f996?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Information Security Analyst | Future Group | A$100k–180k/yr | Dec 24 | “Remote - Australia” | [Details](https://firstmonday.ai/jobs/information-security-analyst-future-group-662bd128?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Senior DevOps Engineer | Climavision | A$170k–212k/yr | Dec 22 | “Fully Remote from Australia” | [Details](https://firstmonday.ai/jobs/senior-devops-engineer-climavision-7439496e?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Account Configuration Tech Lead | Corpay | – | Dec 24 | “AUS Remote - Corporate Overhead” | [Details](https://firstmonday.ai/jobs/account-configuration-tech-lead-corpay-6887b7f3?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Forward Deployed Engineer | Mesh | – | Dec 22 | “APAC - Remote” | [Details](https://firstmonday.ai/jobs/forward-deployed-engineer-mesh-9671f0f8?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Sales
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Enterprise Business Development Representative – AUS | Sardine | A$100k–120k/yr | Dec 15 | “Remote - Australia” | [Details](https://firstmonday.ai/jobs/enterprise-business-development-representative-aus-sardine-76c12a4e?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Business Development – Software Acquisition Origination and Founder Relationships | Volaris Group | A$90k–110k/yr | Dec 15 | “Candidates must be based in Australia or New Zealand.” | [Details](https://firstmonday.ai/jobs/business-development-software-acquisition-origination-and-founder-relationships-fully-remote-volarisgroup-12d7847a?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Enterprise Account Executive | Dozuki | $125k/yr | Dec 14 | “Based in Australia, with the ability to travel to customer sites…” | [Details](https://firstmonday.ai/jobs/enterprise-account-executive-dozuki-e5010899?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Regional Sales Director ANZ | Energy Exemplar | – | Dec 17 | “Australia - Remote” | [Details](https://firstmonday.ai/jobs/regional-sales-director-anz-energy-exemplar-c1571481?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Business Development Representative | Kinsta | – | Dec 17 | “a Business Development Representative (BDR) in the APAC region” | [Details](https://firstmonday.ai/jobs/business-development-representative-kinsta-92de859b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sales Development Representative | Employment Hero | – | Dec 16 | “Australia” | [Details](https://firstmonday.ai/jobs/sales-development-representative-employment-hero-cfab48b9?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sr. Solution Engineer, AMS | Rimini Street | – | Dec 16 | “this remote position is open to qualified candidates located in…” | [Details](https://firstmonday.ai/jobs/sr-solution-engineer-ams-rimini-street-0c2ce0e5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Director of Client Engagement | CAI | – | Dec 15 | “Australia” | [Details](https://firstmonday.ai/jobs/director-of-client-engagement-cai-7ecfa07e?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sales Manager | Zone & Co | – | Dec 14 | “Australia” | [Details](https://firstmonday.ai/jobs/sales-manager-apac-zone-2c3b6fab?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sales Account Executive | Veracross | – | Dec 14 | “Australia based, must have right to work in Australia” | [Details](https://firstmonday.ai/jobs/sales-account-executive-veracross-629e4db8?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sales and Business Development Specialist | iClassPro | – | Dec 4 | “This position is fully remote from within Australia and requires…” | [Details](https://firstmonday.ai/jobs/sales-and-business-development-specialist-iclasspro-2c6350a5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| High Ticket Sales Lead | Arora Media | $75k–95k/yr | Dec 19 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/high-ticket-sales-lead-arora-media-c69e6871?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Head of Asia GTM | Vinci | $150k–300k/yr | Dec 22 | “Remote \| APAC” | [Details](https://firstmonday.ai/jobs/head-of-asia-gtm-vinci-36bd3786?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Account Executive- APAC | Vinci | $120k–250k/yr | Dec 22 | “Remote \| APAC” | [Details](https://firstmonday.ai/jobs/account-executive-apac-vinci-5ac73f54?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Solutons Architect APAC | Mews | A$160k–195k/yr | Dec 22 | “Australia” | [Details](https://firstmonday.ai/jobs/solutons-architect-apac-mews-a8202977?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Business Development Representative | Gorgias | A$63k–69k/yr | Dec 21 | “Australia \| Remote” | [Details](https://firstmonday.ai/jobs/business-development-representative-gorgias-67e2af85?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Account Executive | Alpaca | – | Dec 23 | “Remote – Asia-Pacific” | [Details](https://firstmonday.ai/jobs/account-executive-uk-europe-alpaca-e5a07e6f?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Inside Sales Specialist | Revvity | – | Dec 23 | “Australia Remote · Australia” | [Details](https://firstmonday.ai/jobs/inside-sales-specialist-revvity-0c5e0515?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Head of CX Sales | Zoom | – | Dec 23 | “Remote (AUS)” | [Details](https://firstmonday.ai/jobs/head-of-cx-sales-apac-zoom-5c6de43e?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Industry Chief QSR | Mitti | – | Dec 22 | “Sydney · Remote: AU” | [Details](https://firstmonday.ai/jobs/industry-chief-qsr-mitti-ba1e177c?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Industry Chief Facility Management | Mitti | – | Dec 22 | “Sydney · Remote: AU” | [Details](https://firstmonday.ai/jobs/industry-chief-facility-management-mitti-494c880b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Account Executive | Fieldwire | – | Dec 21 | “This role is remote within Australia.” | [Details](https://firstmonday.ai/jobs/account-executive-fieldwire-6a319cad?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Senior Director, Biotech Account Management | Thermo Fisher Scientific | – | Dec 21 | “Tokyo, Japan · Melbourne, Australia · Taipei, Taiwan · Remote…” | [Details](https://firstmonday.ai/jobs/senior-director-biotech-account-management-thermo-fisher-scientific-15321f7b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Sales & Business Development Manager | StartupBlink | – | Dec 24 | “Worldwide” | [Details](https://firstmonday.ai/jobs/sales-business-development-manager-startupblink-03b1b4f8?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Customer success
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Customer Success Manager | Blackbaud | – | Dec 19 | “Applicants must be based in Australia” | [Details](https://firstmonday.ai/jobs/customer-success-manager-blackbaud-49b78ff3?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Onboarding Specialist, Hotels (APAC, Full-time Contract) | Valsoft | – | Dec 18 | “Australia” | [Details](https://firstmonday.ai/jobs/onboarding-specialist-hotels-apac-full-time-contract-valsoft-5aabdebe?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Strategic Accounts Support Expert | Docusign | – | Dec 17 | “Remote, NS, AU” | [Details](https://firstmonday.ai/jobs/strategic-accounts-support-expert-docusign-57de5d18?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Customer Success Manager | Triple Whale | – | Dec 15 | “Remote - Australia” | [Details](https://firstmonday.ai/jobs/customer-success-manager-apac-triple-whale-194e4680?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Technical Product Support Specialist | Xtremepush | – | Dec 15 | “This is a remote role based in Australia.” | [Details](https://firstmonday.ai/jobs/technical-product-support-specialist-xtremepush-74dbd1f0?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Solution Engineer | Cellebrite | – | – | “This position is based in Australia and primarily supports customers…” | [Details](https://firstmonday.ai/jobs/solution-engineer-cellebrite-808f7649?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sr Client Service Manager | Wealth Enhancement | $85k–110k/yr · currency not stated | Dec 16 | “Remote - Any” | [Details](https://firstmonday.ai/jobs/sr-client-service-manager-wealth-enhancement-14afe9e9?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Technical Support Engineer | Jamf | – | Dec 26 | “We are only able to accept applications from those based in…” · In the office occasionally (Jamf office) | [Details](https://firstmonday.ai/jobs/technical-support-engineer-apac-jamf-12511890?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Senior Support Engineer | Render | – | Dec 23 | “Based in Australia with the right to work, and open to an…” | [Details](https://firstmonday.ai/jobs/senior-support-engineer-render-6e05bbf9?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| VIP Account Manager | Gamdom | – | Dec 22 | “This position is open exclusively to candidates currently based in…” | [Details](https://firstmonday.ai/jobs/vip-account-manager-gamdom-4c864142?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Customer Success Manager, Fixed-Term — Parental Leave Coverage | ActiveCampaign | – | Dec 21 | “Australia” | [Details](https://firstmonday.ai/jobs/customer-success-manager-fixed-term-parental-leave-coverage-activecampaign-ad2809c8?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Technical Support Engineer | Lovable | – | Dec 21 | “Technical Support Engineer (APAC)” | [Details](https://firstmonday.ai/jobs/technical-support-engineer-lovable-5e641e34?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Data and AI
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Ontologist \[gn\] | Actian | $190k/yr | Dec 3 | “Australia - Remote” | [Details](https://firstmonday.ai/jobs/ontologist-gn-actian-6bfe4bfd?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| AI Tutor, Irish – Temporary | SpaceX\_Global | – | Dec 18 | “This is a remote role which may be performed from Australia” | [Details](https://firstmonday.ai/jobs/ai-tutor-irish-temporary-spacex-global-7c253ceb?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| AI Tutor, Maltese – Temporary | SpaceX\_Global | – | Dec 18 | “This is a remote role which may be performed from Australia” | [Details](https://firstmonday.ai/jobs/ai-tutor-maltese-temporary-spacex-global-3dc7e6a5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Domain Expert, Associate | Dataminr | – | Dec 17 | “Australia - Remote” · Remote or hybrid, by choice | [Details](https://firstmonday.ai/jobs/domain-expert-associate-dataminr-60a60db1?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sr Field Force Analyst & Reporting Expert | Insulet | – | Dec 14 | “While based in Australia, this role will work deeply in data bricks…” | [Details](https://firstmonday.ai/jobs/sr-field-force-analyst-reporting-expert-insulet-df51dcf0?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Agentic AI Development – Client Facing | Arora Media | $80k–90k/yr | Dec 19 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/agentic-ai-development-client-facing-arora-media-c47e5bd5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| 206840 – Data Architect-Snr | Orion Innovation | – | Dec 18 | “Global” | [Details](https://firstmonday.ai/jobs/206840-data-architect-snr-orion-innovation-71caccae?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Data Engineer | Trust Wallet | – | Dec 16 | “Remote - Global” | [Details](https://firstmonday.ai/jobs/senior-data-engineer-trust-wallet-82c6eb6f?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| AI Innovation Associate-Remote | Binance | – | Dec 22 | “Australia · Hong Kong · Japan · Macau · Malaysia · New Zealand ·…” | [Details](https://firstmonday.ai/jobs/ai-innovation-associate-remote-binance-0b430f82?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Operations
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Research Strategy & Operations Lead | Augur | $90k–110k/yr · employment | Dec 7 | “United States · New Zealand · Australia · Canada · United Kingdom” | [Details](https://firstmonday.ai/jobs/research-strategy-operations-lead-augur-879dbc56?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Chief of Staff | Augur | $100,000-$120,000/yr · employment · currency not stated | Dec 7 | “United States · New Zealand · Australia · Canada · United Kingdom” | [Details](https://firstmonday.ai/jobs/chief-of-staff-augur-44469b05?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Australia Wind Services Parts Specialist | GE Vernova | – | Dec 17 | “Remote” | [Details](https://firstmonday.ai/jobs/australia-wind-services-parts-specialist-ge-vernova-03aeea70?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sr Project Coordinator – Clinical Pharmacology Services (CPS) | Fortrea | – | Dec 15 | “Sydney · Melbourne · Remote Australia” | [Details](https://firstmonday.ai/jobs/sr-project-coordinator-clinical-pharmacology-services-cps-fortrea-c94bee31?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Sr Project Manager – Clinical Pharmacology Services (CPS) | Fortrea | – | Dec 15 | “Sydney · Melbourne · Remote Australia” | [Details](https://firstmonday.ai/jobs/sr-project-manager-clinical-pharmacology-services-cps-fortrea-556a3c39?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Onboarding & Client Lifecycle Operations Manager | Reap | – | Nov 24 | “Hong Kong · Taiwan · United Arab Emirates · Malaysia · Australia ·…” | [Details](https://firstmonday.ai/jobs/onboarding-client-lifecycle-operations-manager-reap-4bdaacad?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Operations Investment Specialist: Client Services Associate | Boldin | $100,000 - 120,000/yr · currency not stated | Dec 17 | “Worldwide” | [Details](https://firstmonday.ai/jobs/operations-investment-specialist-client-services-associate-boldin-690dfa5d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Manager, Launch and Readiness Execution | Veo - Corporate | $140k–160k/yr · currency not stated | Dec 17 | “Anywhere” | [Details](https://firstmonday.ai/jobs/senior-manager-launch-and-readiness-execution-veo-micromobility-59db19b3?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Solutions Manager EMEA – Lifecycle & Professional Services | TES AMM Central Europe | €6,500–8,000/mo | – | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/solutions-manager-emea-lifecycle-professional-services-tes-amm-central-europe-c199df9d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Vice President, Operations & Patient Experience | Kaelum Search | $200k–350k/yr | Dec 15 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/vice-president-operations-patient-experience-kaelum-search-4caeebca?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Head of Physical Security | Bybit | – | Dec 20 | “Abu Dhabi, UAE · APAC - Remote · Dubai, UAE · Europe - Remote ·…” | [Details](https://firstmonday.ai/jobs/head-of-physical-security-bybit-4637438b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Licensing Coordinator (Contractor) | Duolingo | – | Dec 17 | “Worldwide” | [Details](https://firstmonday.ai/jobs/licensing-coordinator-contractor-duolingo-abdfa4a0?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Regional Support Leader | Veo - Operations | – | Dec 16 | “Anywhere” | [Details](https://firstmonday.ai/jobs/regional-support-leader-veo-operations-746d970b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Director, Integration & Business Transformation | Volaris Group | – | Dec 22 | “Remote Australia · Remote, New Zealand” | [Details](https://firstmonday.ai/jobs/director-integration-business-transformation-volarisgroup-17a5fe7a?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Internal Secondment Opportunity – Roving Awards and Partnership Manager (Job Share) | Relief International | – | Dec 24 | “Location Remote, from any registered RI country office” | [Details](https://firstmonday.ai/jobs/internal-secondment-opportunity-roving-awards-and-partnership-manager-job-share-relief-international-acab69a5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Vice President, Business Development and Commercial Transformation | Sandvik | – | Dec 23 | “Able to lead effectively in a remote role across North America…” | [Details](https://firstmonday.ai/jobs/vice-president-business-development-and-commercial-transformation-sandvik-6b01e984?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Driver | Zep | – | Dec 22 | “LTM Remote” | [Details](https://firstmonday.ai/jobs/driver-zepinc-c6af85ed?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Process Owner – Forecast to Plan | ROCKWOOL Group | – | Dec 22 | “Hedehusene · Fogang (Factory) · Bangkok · Rayong · Jakarta · Ho Chi…” | [Details](https://firstmonday.ai/jobs/process-owner-forecast-to-plan-rockwool-236cf966?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Finance
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| State & Local Tax Principal – Income & Franchise Tax | Baker Tilly | – | Dec 16 | “we are opened to where you can be based as well” | [Details](https://firstmonday.ai/jobs/state-local-tax-principal-income-franchise-tax-baker-tilly-7b9cb324?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Senior Tax Manager | World Business Lenders | – | Dec 23 | “100% remote, open to candidates in any country outside the United…” | [Details](https://firstmonday.ai/jobs/senior-tax-manager-world-business-lenders-23263f45?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## People and HR
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Talent Acquisition Specialist | Miaplaza | $24–31/hr · employment | Dec 18 | “Our 100% remote team can work from any productive location within or…” | [Details](https://firstmonday.ai/jobs/talent-acquisition-specialist-miaplaza-5a0d6c16?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| GTM Recruiter (Contract) | Augment | $55–75/hr | Nov 30 | “We welcome applications from candidates worldwide.” | [Details](https://firstmonday.ai/jobs/gtm-recruiter-contract-augment-95b84758?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| APAC Regional Total Rewards Leader | Copeland | – | Dec 24 | “Hong Kong, Hong Kong SAR · Shanghai, China · Remote Singapore ·…” | [Details](https://firstmonday.ai/jobs/apac-regional-total-rewards-leader-copeland-857aca09?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| RP 26 Roster -HR Process and Procedure Excellence Consultant | CIMMYT | – | Dec 23 | “Mexico · Germany · United Kingdom · Australia · Thailand” | [Details](https://firstmonday.ai/jobs/rp-26-roster-hr-process-and-procedure-excellence-consultant-cimmyt-b22a7f36?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Portfolio People & Talent Partner | Volaris Group | – | Dec 22 | “Remote Australia” | [Details](https://firstmonday.ai/jobs/portfolio-people-talent-partner-volarisgroup-2ab4d3a4?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Senior People Business Partner | Sensiba | – | Dec 21 | “Australia” | [Details](https://firstmonday.ai/jobs/senior-people-business-partner-sensiba-aafbfbd2?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| C&B Specialist | Boosta | – | Dec 23 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/c-b-specialist-boosta-3cf46659?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Marketing
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Growth Strategist – eCommerce | Right Hook Digital | A$100k–140k/yr | Dec 14 | “Australia” | [Details](https://firstmonday.ai/jobs/growth-strategist-ecommerce-right-hook-digital-f54b4bd8?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Freelance Marketing Manager | Natural Cycles | – | Dec 11 | “Based in Australia: Sydney or Melbourne is ideal, and Perth works…” · In the office occasionally | [Details](https://firstmonday.ai/jobs/freelance-marketing-manager-australia-natural-cycles-698a82cb?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Event Marketing Specialist | Wealth Enhancement | $70,000 to $80,000/yr · currency not stated | Dec 17 | “Remote - Any” | [Details](https://firstmonday.ai/jobs/event-marketing-specialist-wealth-enhancement-772ff672?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Rehab Media Buyer | TNT Growth | $100k–150k/yr · currency not stated | – | “Location Fully remote. We hire wherever the right person is.” | [Details](https://firstmonday.ai/jobs/senior-rehab-media-buyer-tntgrowth-66063c26?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| SEO & Data Analyst | Discovered | $30k–50k/yr | Dec 8 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/seo-data-analyst-discovered-d2d02c3d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior SEO Specialist (Trustpilot iGaming) | Boosta | – | Dec 18 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/senior-seo-specialist-trustpilot-igaming-boosta-0d4dba39?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Growth & Partnerships Associate | Peaktew | – | Dec 17 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/growth-partnerships-associate-peaktew-e27a777d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Growth Associate | Peaktew | – | Dec 17 | “Remote (International)” | [Details](https://firstmonday.ai/jobs/growth-associate-peaktew-a73f776d?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Social Content Producer (Manager) | GiveDirectly | – | Dec 16 | “Global” | [Details](https://firstmonday.ai/jobs/social-content-producer-manager-givedirectly-788d1759?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Growth Marketing Manager, Platform (Developer Tools) | Bitrise | – | Dec 16 | “we’re a remote-first company, and this role is open to candidates…” | [Details](https://firstmonday.ai/jobs/growth-marketing-manager-platform-developer-tools-bitrise-39c8211f?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior SEO Strategist | ProperExpression | – | Dec 15 | “Worldwide” | [Details](https://firstmonday.ai/jobs/senior-seo-strategist-properexpression-30e00aff?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Thumbnail Designer – Projects (Contractor) | Cloud9 Esports | – | Dec 15 | “This is a project-based remote contractor position open to…” | [Details](https://firstmonday.ai/jobs/thumbnail-designer-projects-contractor-cloud9-esports-fc816b51?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Copywriter Consultant | HealthX Partners | – | Dec 14 | “Location: Fully Remote, Anywhere globally” | [Details](https://firstmonday.ai/jobs/copywriter-consultant-multiple-healthx-partners-8a5db9f0?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Short-Form Content Editor | Bolt Farm Treehouse | – | Dec 14 | “We welcome applicants from anywhere in the world.” | [Details](https://firstmonday.ai/jobs/short-form-content-editor-bolt-farm-treehouse-97a70e52?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| SEO Consultant (Freelance) | Boosta | – | Dec 23 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/seo-consultant-freelance-boosta-e22f70d4?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Brazilian Copywriter – (UGC & Social-First) | Paintgun | – | – | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/brazilian-copywriter-ugc-social-first-paintgun-c591db4e?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Mexican Copywriter – (UGC & Social-First) | Paintgun | – | – | “Remote (worldwide)” | [Details](https://firstmonday.ai/jobs/mexican-copywriter-ugc-social-first-paintgun-64c6de5c?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| GEO & Performance Marketing Manager | team.blue Global | – | Dec 10 | “Wherever you’re based, this role involves working within a ±2 CET…” · Remote or hybrid, by choice (Wieselburg) | [Details](https://firstmonday.ai/jobs/geo-performance-marketing-manager-team-blue-global-e60b5c8c?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| GEO & Performance Marketing Manager | helloCash | – | Dec 10 | “Wherever you’re based, this role involves working within a ±2 CET…” · Remote or hybrid, by choice (Wieselburg) | [Details](https://firstmonday.ai/jobs/geo-performance-marketing-manager-hellocash-22db9b63?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Product and design
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Senior Producer (2 Year Fixed Term Contract) | dentsu | – | Dec 16 | “The role offers remote working if you are based in Australia and…” | [Details](https://firstmonday.ai/jobs/senior-producer-2-year-fixed-term-contract-dentsu-ed84065a?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| UGC Artist – NFL Universe Football | Voldex Games | – | Dec 15 | “Remote - Canada · Remote - Argentina · Remote - Colombia · Remote…” | [Details](https://firstmonday.ai/jobs/ugc-artist-nfl-universe-football-voldex-games-d7fca43b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Product Manager – Client Activation (B2B Onboarding) | Reap | – | Nov 26 | “Australia · Taiwan · Malaysia · Philippines” | [Details](https://firstmonday.ai/jobs/senior-product-manager-client-activation-b2b-onboarding-reap-0f8d40be?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Product Manager (SAFe) | GDIT | $130,603 - $176,697/yr · currency not stated | Dec 18 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/senior-product-manager-safe-gdit-43553c84?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Product Manager, Data Platform | Enveritas | $135k–155k/yr · currency not stated | Dec 17 | “Global - Remote Work” | [Details](https://firstmonday.ai/jobs/product-manager-data-platform-enveritas-20d6fa95?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Product Lead – Analytics & OLAP | Supabase | – | Dec 15 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/product-lead-analytics-olap-supabase-e5d3ab5f?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Product Manager, Global Stocks Product Manager, Global Stocks | Alpaca | – | Dec 24 | “Remote - APAC” | [Details](https://firstmonday.ai/jobs/product-manager-global-stocks-product-manager-global-stocks-alpaca-ad949e68?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Product Developer, Skincare | Kitsch | – | – | “The role is 100% remote and we are open on where you are based.” | [Details](https://firstmonday.ai/jobs/product-developer-skincare-kitsch-2d9e4840?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Senior Product Designer | Supabase | – | Dec 21 | “Remote, Global” | [Details](https://firstmonday.ai/jobs/senior-product-designer-supabase-35be39eb?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Product Designer – January 2027 | SafetyWing | – | Dec 21 | “Fully remote work environment – work from anywhere globally” | [Details](https://firstmonday.ai/jobs/product-designer-january-2027-safetywing-6b969cc3?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Healthcare
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Clinical Operations Manager | Syneos Health | – | Dec 18 | “AUS-Remote” | [Details](https://firstmonday.ai/jobs/clinical-operations-manager-syneos-health-3546b6c8?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Site Identification Specialist | Syneos Health | – | Dec 17 | “AUS-Remote · NZL-Remote” | [Details](https://firstmonday.ai/jobs/site-identification-specialist-syneos-health-9cd2d26a?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| Consultant Psychiatrist – Telehealth (0.2 FTE) | Mediix | – | Dec 24 | “Australia” | [Details](https://firstmonday.ai/jobs/consultant-psychiatrist-telehealth-mediix-a699c796?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Registered Counsellor | Sonder.io | – | Dec 21 | “This position requires you to be based anywhere in Australia…” | [Details](https://firstmonday.ai/jobs/registered-counsellor-nz-sonder-io-29919084?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Couples Therapist | OurRitual | – | Dec 22 | “Remote flexibility - work from anywhere in the world.” | [Details](https://firstmonday.ai/jobs/couples-therapist-ourritual-0009eca1?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Education
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Client Training Specialist | ABC | – | Dec 16 | “Australia” | [Details](https://firstmonday.ai/jobs/client-training-specialist-abcfinancial-cbc8fe90?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| RP 26 Roster – Learning and Development Strategy Consultant | CIMMYT | – | Dec 23 | “Mexico · Canada · United Kingdom · Singapore · Australia” | [Details](https://firstmonday.ai/jobs/rp-26-roster-learning-and-development-strategy-consultant-cimmyt-621eca9a?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Health Curriculum Developer | Miaplaza | $62k–69k/yr | Dec 21 | “Location: 100% remote (within or outside the U.S.)” | [Details](https://firstmonday.ai/jobs/health-curriculum-developer-miaplaza-3a372b83?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| External Panel Members (Programme Validations) | Arden University | – | Dec 21 | “Events take place online via MS Teams, so you can take part from…” | [Details](https://firstmonday.ai/jobs/external-panel-members-programme-validations-arden-university-642b95f9?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ## Other
 
 | Job | Company | Pay | Posted | Why it's open to Australia | Details |
 | --- | --- | --- | --- | --- | --- |
-| Senior Exploration Geologist, Quebec (P.Geo. required) | KoBold Metals | $110k–170k/yr · US | Dec 18 | “All candidates must be legally authorized to work in one of the…” | [Details](https://firstmonday.ai/jobs/senior-exploration-geologist-quebec-p-geo-required-kobold-metals-a140bbd7?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Associate OT Security Analyst (AUS) | Dragos | A$90k/yr | Dec 13 | “Australia” | [Details](https://firstmonday.ai/jobs/associate-ot-security-analyst-aus-dragos-f3e920cc?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| VIP Relationship Manager – Korean Speaking | Bybit | – | Dec 17 | “APAC - Remote” | [Details](https://firstmonday.ai/jobs/vip-relationship-manager-korean-speaking-bybit-e0dedab4?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Legal Counsel, Commercial & Payments | Linktree | – | Dec 16 | “We’re looking for an Australia-based senior commercial lawyer and…” | [Details](https://firstmonday.ai/jobs/senior-legal-counsel-commercial-payments-linktree-c6b98da5?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Senior Incident Response Forensics Analyst | Arctic Wolf | – | Dec 16 | “Remote, Australia” | [Details](https://firstmonday.ai/jobs/senior-incident-response-forensics-analyst-arctic-wolf-5bf2b938?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Agent Oversight, Analyst | Western Union | – | Dec 15 | “Work from Home - Australia” | [Details](https://firstmonday.ai/jobs/agent-oversight-analyst-westernunion-1e888222?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Incident Response Senior Consultant | CrowdStrike | – | Dec 14 | “Australia - Remote, NW · Australia - Remote, WA · Australia…” | [Details](https://firstmonday.ai/jobs/incident-response-senior-consultant-crowdstrike-6dd69425?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Director of Impact and Learning | Meliore Foundation | – | Dec 4 | “This is a global, remote-first role open to applicants worldwide.” | [Details](https://firstmonday.ai/jobs/director-of-impact-and-learning-meliore-foundation-93d6927a?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
-| Associate Director, Global Information Innovation | Meliore Foundation | – | Dec 4 | “This is a fully global role, and we welcome applications from…” | [Details](https://firstmonday.ai/jobs/associate-director-global-information-innovation-meliore-foundation-4e8f2ecf?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52) |
+| QA Coordinator | Aegis Ventures | $80k–90k/yr · US | Dec 23 | “This is a remote, US-based or Australia-based position.” | [Details](https://firstmonday.ai/jobs/qa-coordinator-aegis-ventures-e4991b10?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Senior Threat Emulation & Exposure Consultant | CrowdStrike | – | Dec 24 | “Must also be located in Australia with valid working rights.” | [Details](https://firstmonday.ai/jobs/senior-threat-emulation-exposure-consultant-crowdstrike-639cae5e?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Research Analyst (Health Insurance Marketplace) | GDIT | $86k–103k/yr | Dec 25 | “Any Location / Remote” | [Details](https://firstmonday.ai/jobs/research-analyst-health-insurance-marketplace-gdit-cf2cd688?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Grantmaking roles with the Animal Welfare Fund | Centre for Effective Altruism | $113k–167k/yr | Dec 18 | “Remote - Global” | [Details](https://firstmonday.ai/jobs/grantmaking-roles-with-the-animal-welfare-fund-centre-for-effective-altruism-ea40ba81?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
+| Counsel, Data Licensing and Monetization | Rwazi | – | Dec 24 | “Global (Remote)” | [Details](https://firstmonday.ai/jobs/counsel-data-licensing-and-monetization-rwazi-2dd0b33b?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53) |
 
 ---
 
-**Get the new remote jobs open to you in Australia by email every Monday:** [sign up for the weekly list](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52).
+**Get the new remote jobs open to you in Australia by email every Monday:** [sign up for the weekly list](https://firstmonday.ai/weekly?from=github&utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53).
 
-Every remote job open to people in Australia, not only this week's: [firstmonday.ai](https://firstmonday.ai/jobs/australia?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w52). [All 29 countries](../README.md) · [How we pick](../README.md#how-we-pick)
+Every remote job open to people in Australia, not only this week's: [firstmonday.ai](https://firstmonday.ai/jobs/australia?utm_source=github&utm_medium=repo&utm_campaign=aus&utm_content=2026-w53). [All 29 countries](../README.md) · [How we pick](../README.md#how-we-pick)
 
 © First Monday. All rights reserved: you may link to this list and quote it with attribution (see [LICENSE](../LICENSE)).
